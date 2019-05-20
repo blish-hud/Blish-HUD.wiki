@@ -50,6 +50,10 @@ Not all items are complete / used.  These items will likely not be documented as
   * PlayerService
   * SettingsService
 * Pathing [dev-branch]
+  * Behavior
+    * CopyLandmark
+    * Bounce
+    * InZone
 * Modules
 
 # UI:
