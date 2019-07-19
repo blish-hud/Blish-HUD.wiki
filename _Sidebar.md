@@ -4,3 +4,4 @@
 ***
 #### Blish HUD Development
 * ##### [GW2 Web API](https://github.com/blish-hud/Blish-HUD/wiki/GW2-API)
+* ##### [ref.dat](https://github.com/blish-hud/Blish-HUD/wiki/ref.dat)
