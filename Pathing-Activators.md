@@ -49,14 +49,6 @@ Parameter | Description | Accepted Values | Default Value
 radius | The radius that the `fromTarget` will activate the activator if it is within. | _float_ | 5.00  
 fromTarget | The position the distance is determined from. | player, camera | player
 
-### OnMount(mount)
-_**Requires the [arcdps service](https://github.com/blish-hud/arcdps-bhud/releases) to be enabled!**_  
-Activates when the player is currently riding the specified [_mount_].  If no [_mount_] is specified, any mount will activate the activator.
-
-Parameter | Description | Accepted Values | Default Value
--- | -- | -- | --
-mount | The mount that will activate the activator. | any, raptor, springer, skimmer, jackal, griffon, rollerbeetle, warclaw, skyscale, none | any
-
 ### IsCommander()
 Activates when the player has their commander tag on.
 
