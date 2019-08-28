@@ -1,6 +1,4 @@
 ### How to Use Blish HUD
-#### Overview
-[[Standard vs. Sentry Releases]]
 #### Modules
 [Manually Adding a Module](https://github.com/blish-hud/Blish-HUD/wiki/Manually-Adding-a-Module)
 #### Pathing (Markers & Trails)
