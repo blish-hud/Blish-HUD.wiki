@@ -1,7 +1,3 @@
-_**This page references features which are not included in the latest release of Blish HUD and are still in development.**_
-
-# Details
-
 Launch options allow you to set lower level settings in the overlay at launch.  These can be added to a Blish HUD shortcut or when launched from a console.
 
 ## Parameters
