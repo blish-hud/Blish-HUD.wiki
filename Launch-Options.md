@@ -1,0 +1,45 @@
+_**This page references features which are not included in the latest release of Blish HUD and are still in development.**_
+
+# Details
+
+Launch options allow you to set lower level settings in the overlay at launch.  These can be added to a Blish HUD shortcut or when launched from a console.
+
+## Parameters
+
+### -p, --process
+
+_Default: `Gw2-64`_
+
+The name of the process the overlay will be waiting for (without `.exe`). This parameter is used in conjunction with -w, --window.
+
+### -w, --window
+
+_Default: `ArenaNet_Dx_Window_Class`_
+
+The name of the window Blish HUD should overlay. This parameter is used in conjunction with -p, --process.
+
+### -s, --settings
+
+_Default: `%userprofile%\Guild Wars 2\addons\blishhud`_
+
+The directory where Blish HUD should load and save settings and other persistent data from/to.
+
+### -r, --ref
+
+_Default: `.\ref.dat`_
+
+The path to the ref.dat file which primarily contains texture and audio assets for Blish HUD. 
+
+## Examples
+
+### Overlay a different application (esp. for testing)
+
+Identify the process name and window name.  Window Spy (a utility that comes with [AutoHotKey](https://www.autohotkey.com/download/)) does a good job of acquiring the required info.
+
+![](https://i.imgur.com/00AVJej.png)
+
+`".\Blish HUD.exe" --process powershell --window ConsoleWindowClass` will have Blish HUD overlay a PowerShell window.
+
+### Save application settings in the current directory
+
+`".\Blish HUD.exe" --settings .\`
