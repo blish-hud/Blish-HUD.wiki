@@ -26,6 +26,12 @@ _Default: `.\ref.dat`_
 
 The path to the ref.dat file which primarily contains texture and audio assets for Blish HUD. 
 
+### -m, --mumble
+
+_Default: `MumbleLink`_
+
+The name of the Mumble Link target that Blish HUD should be reading from (if you are using the `-mumble` parameter with Guild Wars 2).
+
 ## Examples
 
 ### Overlay a different application (esp. for testing)
