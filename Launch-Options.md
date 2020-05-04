@@ -32,6 +32,31 @@ _Default: `MumbleLink`_
 
 The name of the Mumble Link target that Blish HUD should be reading from (if you are using the `-mumble` parameter with Guild Wars 2).
 
+### -F, --unlockfps
+
+_Default: `false`_
+
+Allows you to unlock the max FPS making Blish HUD render as quickly as it can.
+
+### -f, --maxfps
+
+_Default: `60`_
+
+Allows you to set the max target FPS (mutually exclusive with --unlockfps).
+
+### -d, --debug
+
+_Default: `false`_
+
+When enabled:
+* Shows FPS and other timings in the top-right corner.
+* Module exceptions are rethrown (where they would otherwise be handled) to enable debugging Modules easier.
+* Sets the minimum output log level to DEBUG.
+
+### -M, --module
+
+Expects the path to a Blish HUD module file (.bhm).  When specified, Blish HUD will load this module and attempt to enable it when launched.  Useful when developing modules.
+
 ## Examples
 
 ### Overlay a different application (esp. for testing)
@@ -45,3 +70,7 @@ Identify the process name and window name.  Window Spy (a utility that comes wit
 ### Save application settings in the current directory
 
 `".\Blish HUD.exe" --settings .\`
+
+### Debugging a module
+
+`".\Blish HUD.exe" --module "C:\Users\username\Source\Repos\MyNewModule\bin\Debug\net472\MyNewModule.bhm" --debug`
