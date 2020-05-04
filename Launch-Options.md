@@ -2,31 +2,31 @@ Launch options allow you to set lower level settings in the overlay at launch.  
 
 ## Parameters
 
-### -p, --process
+### -p, --process <Gw2-64>
 
 _Default: `Gw2-64`_
 
 The name of the process the overlay will be waiting for (without `.exe`). This parameter is used in conjunction with -w, --window.
 
-### -w, --window
+### -w, --window <ArenaNet_Dx_Window_Class>
 
 _Default: `ArenaNet_Dx_Window_Class`_
 
 The name of the window Blish HUD should overlay. This parameter is used in conjunction with -p, --process.
 
-### -s, --settings
+### -s, --settings <path\to\settings\dir\>
 
 _Default: `%userprofile%\Guild Wars 2\addons\blishhud`_
 
 The directory where Blish HUD should load and save settings and other persistent data from/to.
 
-### -r, --ref
+### -r, --ref <path\to\ref.dat>
 
 _Default: `.\ref.dat`_
 
 The path to the ref.dat file which primarily contains texture and audio assets for Blish HUD. 
 
-### -m, --mumble
+### -m, --mumble <MumbleLink>
 
 _Default: `MumbleLink`_
 
@@ -38,7 +38,7 @@ _Default: `false`_
 
 Allows you to unlock the max FPS making Blish HUD render as quickly as it can.
 
-### -f, --maxfps
+### -f, --maxfps <60>
 
 _Default: `60`_
 
@@ -53,7 +53,7 @@ When enabled:
 * Module exceptions are rethrown (where they would otherwise be handled) to enable debugging Modules easier.
 * Sets the minimum output log level to DEBUG.
 
-### -M, --module
+### -M, --module <path\to\module.bhm>
 
 Expects the path to a Blish HUD module file (.bhm).  When specified, Blish HUD will load this module and attempt to enable it when launched.  Useful when developing modules.
 
