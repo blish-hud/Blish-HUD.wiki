@@ -75,4 +75,10 @@ Identify the process name and window name.  Window Spy (a utility that comes wit
 
 ### Debugging a module
 
-`".\Blish HUD.exe" --module "C:\Users\username\Source\Repos\MyNewModule\bin\Debug\net472\MyNewModule.bhm" --debug`
+#### Packed module
+
+`".\Blish HUD.exe" --module "C:\Source\MyNewModule\bin\Debug\MyNewModule.bhm" --debug`
+
+#### Unpacked module
+
+`".\Blish HUD.exe" --module "C:\Source\MyNewModule\bin\Debug" --debug`
