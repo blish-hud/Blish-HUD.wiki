@@ -55,7 +55,9 @@ When enabled:
 
 ### -M, --module <path\to\module.bhm>
 
-Expects the path to a Blish HUD module file (.bhm).  When specified, Blish HUD will load this module and attempt to enable it when launched.  Useful when developing modules.
+Expects the path to a Blish HUD module file (.bhm) OR the path to a directory which contains an unpacked module.  When specified, Blish HUD will load this module and attempt to enable it when launched.  Useful when developing modules.
+
+If using a directory, be sure that your path does not end in `\` otherwise the closing double quote will be escaped.
 
 ## Examples
 
