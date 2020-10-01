@@ -1,1 +1,0 @@
-Blish HUD uses [Gw2Sharp](https://github.com/Archomeda/Gw2Sharp) to make most calls to the [Guild Wars 2 Web API](https://wiki.guildwars2.com/wiki/API:2).
