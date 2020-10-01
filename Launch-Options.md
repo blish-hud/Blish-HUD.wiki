@@ -8,6 +8,10 @@ _Default: `Gw2-64`_
 
 The name of the process the overlay will be waiting for (without `.exe`). This parameter is used in conjunction with -w, --window.
 
+### -P, --pid <pid>
+
+The PID of the process the overlay will be waiting for to overlay.  Has a higher priority than -p, --process but a lower priority than -m, --mumble.
+
 ### -w, --window <ArenaNet_Dx_Window_Class>
 
 _Default: `ArenaNet_Dx_Window_Class`_
